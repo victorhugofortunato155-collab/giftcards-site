@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gift Cards & Microsoft Rewards</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 650px;
+            background: white;
+            margin-top: 40px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            animation: fadeIn 0.5s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h1 {
+            text-align: center;
+            color: #222;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 15px 0;
+            border: 1px solid #e5e5e5;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.02);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #0078ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #005fcc;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gift Cards</h1>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Xbox_logo_2012.svg" />
+            <h3>Gift Card Xbox / Microsoft</h3>
+            <p>Clique no botão abaixo para ver como conseguir:</p>
+            <button onclick="mostrarInfo('info1')">Como conseguir</button>
+            <div id="info1" class="hidden">
+                <p>Para ganhar este gift card, você precisa juntar pontos usando o Microsoft Rewards.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 100 Robux</h3>
+            <p>Requer: 1.500 pontos</p>
+            <button onclick="mostrarInfo('info3')">Como conseguir</button>
+            <div id="info3" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 100 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 400 Robux</h3>
+            <p>Requer: 4.650 pontos</p>
+            <button onclick="mostrarInfo('info4')">Como conseguir</button>
+            <div id="info4" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 400 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 800 Robux</h3>
+            <p>Requer: 9.300 pontos</p>
+            <button onclick="mostrarInfo('info5')">Como conseguir</button>
+            <div id="info5" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 800 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg" />
+            <h3>Gift Card Netflix</h3>
+            <p>Requer: 8.000 pontos (valor aproximado)</p>
+            <button onclick="mostrarInfo('info6')">Como conseguir</button>
+            <div id="info6" class="hidden">
+                <p>Use seus pontos do Microsoft Rewards para resgatar cartões Netflix quando disponíveis.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" />
+            <h3>Gift Card Uber</h3>
+            <p>Requer: 7.500 pontos (valor aproximado)</p>
+            <button onclick="mostrarInfo('info7')">Como conseguir</button>
+            <div id="info7" class="hidden">
+                <p>Use seus pontos do Microsoft Rewards para pegar créditos de Uber quando disponíveis.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarInfo(id) {
+            const box = document.getElementById(id);
+            box.classList.toggle('hidden');
+        }
+
+        function abrirLink() {
+            window.location.href = "<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gift Cards & Microsoft Rewards</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 650px;
+            background: white;
+            margin-top: 40px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            animation: fadeIn 0.5s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h1 {
+            text-align: center;
+            color: #222;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 15px 0;
+            border: 1px solid #e5e5e5;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.02);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #0078ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #005fcc;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gift Cards</h1>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Xbox_logo_2012.svg" />
+            <h3>Gift Card Xbox / Microsoft</h3>
+            <p>Clique no botão abaixo para ver como conseguir:</p>
+            <button onclick="mostrarInfo('info1')">Como conseguir</button>
+            <div id="info1" class="hidden">
+                <p>Para ganhar este gift card, você precisa juntar pontos usando o Microsoft Rewards.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 100 Robux</h3>
+            <p>Requer: 1.500 pontos</p>
+            <button onclick="mostrarInfo('info3')">Como conseguir</button>
+            <div id="info3" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 100 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 400 Robux</h3>
+            <p>Requer: 4.650 pontos</p>
+            <button onclick="mostrarInfo('info4')">Como conseguir</button>
+            <div id="info4" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 400 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Roblox_Logo_2022.svg" />
+            <h3>Gift Card Roblox – 800 Robux</h3>
+            <p>Requer: 9.300 pontos</p>
+            <button onclick="mostrarInfo('info5')">Como conseguir</button>
+            <div id="info5" class="hidden">
+                <p>Junte pontos no Microsoft Rewards e troque por 800 Robux.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg" />
+            <h3>Gift Card Netflix</h3>
+            <p>Requer: 8.000 pontos (valor aproximado)</p>
+            <button onclick="mostrarInfo('info6')">Como conseguir</button>
+            <div id="info6" class="hidden">
+                <p>Use seus pontos do Microsoft Rewards para resgatar cartões Netflix quando disponíveis.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" />
+            <h3>Gift Card Uber</h3>
+            <p>Requer: 7.500 pontos (valor aproximado)</p>
+            <button onclick="mostrarInfo('info7')">Como conseguir</button>
+            <div id="info7" class="hidden">
+                <p>Use seus pontos do Microsoft Rewards para pegar créditos de Uber quando disponíveis.</p>
+                <button onclick="abrirLink()">Juntar Pontos</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarInfo(id) {
+            const box = document.getElementById(id);
+            box.classList.toggle('hidden');
+        }
+
+        function abrirLink() {
+            window.location.href = "COLOQUE_SEU_LINK_AQUI";
+        }
+    </script>
+</body>
+</html>
+";
+        }
+    </script>
+</body>
+</html>
